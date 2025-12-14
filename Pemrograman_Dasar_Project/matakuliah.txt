@@ -1,0 +1,3 @@
+IF101|Pemrograman Dasar|3|1|198501001
+IF102|Struktur Data|4|2|198501001
+IF201|Basis Data|3|3|198502002

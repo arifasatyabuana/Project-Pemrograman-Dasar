@@ -1,0 +1,2 @@
+M001|Budi Santoso|Jl. Merdeka No.10|budi@email.com|2101001|Teknik Informatika|2021|0.00
+M002|Ani Wijaya|Jl. Sudirman No.5|ani@email.com|2101002|Sistem Informasi|2021|0.00

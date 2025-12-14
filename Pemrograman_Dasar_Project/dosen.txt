@@ -1,0 +1,2 @@
+D001|Dr. Ahmad|Jl. Prof. No.1|ahmad@email.com|198501001|Informatika|Machine Learning
+D002|Dr. Siti|Jl. Guru No.2|siti@email.com|198502002|Informatika|Database Systems
